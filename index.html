@@ -1112,7 +1112,7 @@ main{grid-template-columns:repeat(4,minmax(0,1fr))}
 .activity span{font-size:clamp(54px,12vh,118px)}
 </style>
 <script>
-for(const [name,icon,url] of [['Básnička','📖','Básnička/Rozcvicka.html'],['Písnička','🎵','Písnička/index.html']]){
+for(const [name,icon,url] of [['Básnička','📖','Rozcvicka.html'],['Písnička','🎵','pisnicka.html'],['Skládačky','🧩','sloz-postavu.html']]){
  const button=document.createElement('button')
  button.className='tile activity'
  button.innerHTML='<span aria-hidden="true">'+icon+'</span>'+name
@@ -1120,4 +1120,5 @@ for(const [name,icon,url] of [['Básnička','📖','Básnička/Rozcvicka.html'],
  document.querySelector('main').append(button)
 }
 </script>
+
 

@@ -24,6 +24,7 @@ i{position:fixed;top:-40px;pointer-events:none;animation:fall 3s forwards;font-s
 @keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}
 footer{padding:16px;font-size:clamp(16px,2.6vh,26px)}footer button{padding:10px 24px}
 @media(max-width:650px){header{padding:12px 2vw}header button{font-size:15px;padding:9px}main{gap:10px}.tile{border-radius:17px;font-size:14px;height:20vh}.tile img{height:55%}.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(4):after,.tile:nth-child(2):after,.tile:nth-child(3):after,.tile:nth-child(7):after,.tile:nth-child(6):after,.tile:nth-child(8):after,.tile:first-child:after{font-size:12px;padding:4px}#board{grid-template-columns:1fr 1fr}.panel{font-size:16px;padding:5px}.figure{width:min(100%,21vh)}#tray{grid-column:span 2;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,10vh)}}
+body{background:#e2faf7 url("pozadi/smysly.png") center center/100% 100% fixed no-repeat;min-height:100vh}
 </style>
 <header><button id="back">⌂ Hry</button><h1 id="title"></h1><button id="sound" aria-label="Zvuk">🔊</button></header>
 <div id="app"></div>

@@ -8,5 +8,6 @@ window.HRY=[
   {"soubor":"rentgen.html","nazev":"rentgen","ikona":"🎲"},
   {"soubor":"smysly.html","nazev":"smysly","ikona":"🎲"},
   {"soubor":"srdce-a-plice.html","nazev":"srdce a plice","ikona":"🎲"},
-  {"soubor":"myti-rukou.html","nazev":"myti rukou","ikona":"🎲"}
+  {"soubor":"myti-rukou.html","nazev":"myti rukou","ikona":"🎲"},
+  {"soubor":"Rozcvicka.html","nazev":"Rozcvicka","ikona":"🎲"}
 ]

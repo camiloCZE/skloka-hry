@@ -7,5 +7,6 @@ window.HRY=[
   {"soubor":"odreny-medvidek.html","nazev":"odreny medvidek","ikona":"🎲"},
   {"soubor":"rentgen.html","nazev":"rentgen","ikona":"🎲"},
   {"soubor":"smysly.html","nazev":"smysly","ikona":"🎲"},
-  {"soubor":"srdce-a-plice.html","nazev":"srdce a plice","ikona":"🎲"}
+  {"soubor":"srdce-a-plice.html","nazev":"srdce a plice","ikona":"🎲"},
+  {"soubor":"myti-rukou.html","nazev":"myti rukou","ikona":"🎲"}
 ]

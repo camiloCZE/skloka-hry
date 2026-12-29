@@ -9,5 +9,7 @@ window.HRY=[
   {"soubor":"smysly.html","nazev":"smysly","ikona":"🎲"},
   {"soubor":"srdce-a-plice.html","nazev":"srdce a plice","ikona":"🎲"},
   {"soubor":"myti-rukou.html","nazev":"myti rukou","ikona":"🎲"},
-  {"soubor":"Rozcvicka.html","nazev":"Rozcvicka","ikona":"🎲"}
+  {"soubor":"Rozcvicka.html","nazev":"Rozcvicka","ikona":"🎲"},
+  {"soubor":"pisnicka.html","nazev":"pisnicka","ikona":"🎲"},
+  {"soubor":"sloz-postavu.html","nazev":"sloz postavu","ikona":"🎲"}
 ]

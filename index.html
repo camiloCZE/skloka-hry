@@ -7,8 +7,8 @@ main{width:min(94vw,1120px);margin:auto;display:grid;grid-template-columns:repea
 .tile{display:flex;align-items:center;flex-direction:column;justify-content:center;position:relative;height:max(130px,24vh);font-size:clamp(16px,2.9vh,32px);border-radius:30px}
 .tile img{height:68%;width:96%;object-fit:contain;pointer-events:none}
 .tile:disabled{cursor:default}.tile small{font-size:12px;color:#57748b;margin-top:3px}
-.tile:nth-child(5),.tile:nth-child(4),.tile:nth-child(2),.tile:nth-child(3),.tile:nth-child(7),.tile:nth-child(6),.tile:nth-child(8),.tile:nth-child(9),.tile:first-child{outline:5px solid #08baa2;box-shadow:0 10px #079f90}
-.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(4):after,.tile:nth-child(2):after,.tile:nth-child(3):after,.tile:nth-child(7):after,.tile:nth-child(6):after,.tile:nth-child(8):after,.tile:nth-child(9):after,.tile:first-child:after{content:"▶";position:absolute;right:5%;top:8%;color:white;background:#08baa2;border-radius:50%;padding:8px 11px;font-size:18px}
+.tile:nth-child(5),.tile:nth-child(4),.tile:nth-child(2),.tile:nth-child(3),.tile:nth-child(7),.tile:nth-child(6),.tile:nth-child(8),.tile:nth-child(9),.tile.activity,.tile:first-child{outline:5px solid #08baa2;box-shadow:0 10px #079f90}
+.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(5):after,.tile:nth-child(4):after,.tile:nth-child(2):after,.tile:nth-child(3):after,.tile:nth-child(7):after,.tile:nth-child(6):after,.tile:nth-child(8):after,.tile:nth-child(9):after,.tile.activity:after,.tile:first-child:after{content:"▶";position:absolute;right:5%;top:8%;color:white;background:#08baa2;border-radius:50%;padding:8px 11px;font-size:18px}
 #board{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:2vw;width:min(96vw,1200px);margin:auto}
 .panel{border-radius:30px;background:#224573;color:white;padding:10px;display:flex;flex-direction:column;align-items:center;gap:6px}
 .figure{position:relative;width:min(100%,32vh);aspect-ratio:210/440}
@@ -1104,3 +1104,20 @@ function snacks(hardMode){
 
 </script>
 <script>menu()</script>
+<style>
+main{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:850px){main{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){main{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.activity span{font-size:clamp(54px,12vh,118px)}
+</style>
+<script>
+for(const [name,icon,url] of [['Básnička','📖','Básnička/Rozcvicka.html'],['Písnička','🎵','Písnička/index.html']]){
+ const button=document.createElement('button')
+ button.className='tile activity'
+ button.innerHTML='<span aria-hidden="true">'+icon+'</span>'+name
+ button.onclick=()=>location.assign(url)
+ document.querySelector('main').append(button)
+}
+</script>
+
